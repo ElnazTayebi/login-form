@@ -1,6 +1,7 @@
 body {
     margin: 0 auto;
     width: 250px;
+    transition: 0.3s ease-in-out;
 
 }
 
@@ -8,13 +9,16 @@ form {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    width: 100%;
-    height: 100%;
+ 
     padding: 16px;
-    background-color: aqua;
+  
     border-radius: 4px;
 }
 
-.logout {
-    background-color: red;
+.logged-out {
+    background-color: lightgreen;
+}
+
+.logged-in {
+    background-color: lightblue;
 }
