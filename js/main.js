@@ -2,7 +2,10 @@ const form = document.getElementById("loginForm");
 const output = document.getElementById("output");
 const userNameInput = document.getElementById("userName");
 const passwordInput = document.getElementById("password");
+const logoutBtn = document.getElementById("logoutBtn");
 
+
+//when the page is fully loaded
 window.addEventListener("load", () => {
     const user = localStorage.getItem("userName");
     if (user) {
@@ -25,7 +28,6 @@ form.addEventListener("submit", (event) => {
     }
 
     localStorage.setItem("userName", userName);
-    //output.innerText = `Welcome ${userName}`;
     showWelcome(userName);
     setLoggedIn();
 });
@@ -34,7 +36,7 @@ form.addEventListener("submit", (event) => {
 //logout
 logoutBtn.addEventListener("click", () => { 
     localStorage.removeItem("userName");
-    setLoggedOut();
+    
 
     output.innerText = "You have been logged out.";
     userNameInput.value = "";
