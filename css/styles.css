@@ -2,16 +2,13 @@ body {
     margin: 0 auto;
     width: 250px;
     transition: 0.3s ease-in-out;
-
 }
 
 form {
     display: flex;
     flex-direction: column;
     gap: 10px;
- 
     padding: 16px;
-  
     border-radius: 4px;
 }
 
